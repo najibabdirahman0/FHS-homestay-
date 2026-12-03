@@ -1,0 +1,6 @@
+{
+  "name": "FHS Homestay — Arte Plus Jalan Ampang",
+  "description": "Boutique two-bedroom homestay suites at Arte Plus Jalan Ampang, Kuala Lumpur. Ten minutes to KLCC with organic pool, Cloud Podium, and Swedish Garden.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
